@@ -1,0 +1,113 @@
+/* 
+   * = TUDO
+*/
+
+* {
+    /* espaçamento */
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+html {
+    /* altura */
+    height: 100%;
+}
+
+body {
+    /* coloca uma imagem de fundo */
+    background-image: url("img/background2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.nome {
+    /* troca a cor do texto */
+    color: #9932cc;
+    /* troca o tamanho do texto */
+    font-size: 360px;
+    position: absolute;
+    bottom: 500px;
+    /* alinhamento do texto */
+    text-align: center;
+    /* largura */
+    width: 100%;
+}
+
+.personagem {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: 700px;
+}
+
+.textos {
+    position: absolute;
+    bottom: 100px;
+    left: 100px;
+}
+
+.etiqueta {
+    font-size: 26px;
+    color: #ffd319;
+}
+
+h1 {
+    font-size: 72px;
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+.texto-apoio {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.menu {
+    position: absolute;
+    bottom: 40px;
+
+    /* caixa agora é flexivel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /* espaçamento */
+    gap: 20px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    /* arredondamento dos itens */
+    border-radius: 50%;
+    /* como o objeto(imagem) se encaixa */
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #ffffff;
+}
+
+.voce {
+    /* troca a cor de fundo */
+    background-color: #ffd319;
+    /* espaçamento interno */
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+/*
+h1 - seletor
+color - propriedade
+red - valor da propriedade
+SEMPRE - terminar com ;
+sempre - colocar : entre propriedade e valor
+
+bottom = baixo
+top = cima
+left = esquerda
+right = direita
+
+*/
